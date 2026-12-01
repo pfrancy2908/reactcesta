@@ -1,0 +1,8 @@
+{
+  "routes": [
+    { "path": "/", "title": "Catálogo | ReactCesta" },
+    { "path": "/carrito", "title": "Carrito | ReactCesta" },
+    { "path": "/contacto", "title": "Contacto | ReactCesta" },
+    { "path": "/producto/:productId", "title": "Detalle de producto | ReactCesta" }
+  ]
+}
